@@ -770,7 +770,7 @@ var io = new IntersectionObserver(function(entries){
     }
   });
 },{threshold:.12});
-document.querySelectorAll('.reveal, .chart-box').forEach(function(el){ io.observe(el); });
+document.querySelectorAll('.reveal, .chart-box, #chartCloud').forEach(function(el){ io.observe(el); });
 
 /* ========== 误区问答 ========== */
 var MYTHS = [
